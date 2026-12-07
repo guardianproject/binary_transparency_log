@@ -27,38 +27,38 @@
         "url": "https://s3.amazonaws.com/guardianproject/fdroid/archive",
         "countryCode": "US",
         "dnsA": [
-          "16.15.159.78",
-          "16.15.163.79",
-          "16.15.213.12",
-          "16.15.214.201",
-          "16.182.41.168",
-          "52.217.203.152",
-          "52.217.231.192",
-          "52.217.254.32"
+          "16.15.164.201",
+          "16.15.183.86",
+          "16.15.191.62",
+          "16.15.212.59",
+          "16.15.244.215",
+          "52.216.50.176",
+          "52.217.120.216",
+          "54.231.160.8"
         ]
       },
       {
         "url": "https://s3.dualstack.us-east-1.amazonaws.com/guardianproject/fdroid/archive",
         "countryCode": "US",
         "dnsA": [
-          "16.15.159.114",
-          "16.15.183.205",
-          "16.15.212.94",
-          "16.15.214.220",
-          "16.15.236.252",
-          "16.15.244.192",
-          "16.15.244.57",
-          "52.216.213.64"
+          "16.15.228.138",
+          "16.15.228.98",
+          "16.15.254.112",
+          "52.216.36.72",
+          "52.216.54.80",
+          "52.216.56.248",
+          "54.231.194.88",
+          "54.231.226.216"
         ],
         "dnsAAAA": [
-          "2600:1f60:8020::100f:cf4f",
-          "2600:1f60:8060:1::100f:fd4c",
-          "2600:1f60:8080:1::100f:ec42",
-          "2600:1f60:80a0:1::100f:f679",
-          "2600:1f60:80c0:1::100f:d439",
-          "2600:1f60:80c0:1::100f:d453",
-          "2600:1f60:80c0:1::100f:d5a8",
-          "2600:1f60:80c0:1::100f:d6d4"
+          "2600:1f60:8020::100f:cf10",
+          "2600:1f60:8060::100f:b791",
+          "2600:1f60:8080:1::100f:edc4",
+          "2600:1f60:8080:1::100f:edf8",
+          "2600:1f60:80c0:1::100f:d44c",
+          "2600:1f60:80c0:1::100f:d5b8",
+          "2600:1f60:80c0:1::100f:d6aa",
+          "2600:1f60:80c0:1::100f:d73a"
         ]
       },
       {
@@ -113,7 +113,7 @@
         ]
       }
     ],
-    "timestamp": 1796625989092,
+    "timestamp": 1796648390376,
     "antiFeatures": {
       "NonFreeComp": {
         "description": {
@@ -17793,7 +17793,7 @@
         ],
         "changelog": "https://github.com/guardianproject/orbot/releases",
         "issueTracker": "https://github.com/guardianproject/orbot/issues",
-        "lastUpdated": 1769496570000,
+        "lastUpdated": 1796648372055,
         "license": "BSD-3-Clause",
         "sourceCode": "https://github.com/guardianproject/orbot",
         "translation": "https://hosted.weblate.org/projects/guardianproject/orbot",
@@ -17812,6 +17812,68 @@
         "preferredSigner": "a454b87a1847a89ed7f5e70fba6bba96f3ef29c26e0981204fe347bf231dfd5b"
       },
       "versions": {
+        "41e742c77c7c374245ee44f1ef58a250840db876576ac9780690aaa358e7ece1": {
+          "added": 1707858981000,
+          "file": {
+            "name": "/Orbot-17.2.1-RC-1-tor-0.4.8.7-fullperm-universal-release.apk",
+            "sha256": "41e742c77c7c374245ee44f1ef58a250840db876576ac9780690aaa358e7ece1",
+            "size": 112309130,
+            "ipfsCIDv1": "bafybeidrctobcfcpzt4v4eavpizcr3nkylr7d6jpm6se66unpzwnxb5ez4"
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "17.2.1-RC-1-tor-0.4.8.7",
+            "versionCode": 1721300100,
+            "usesSdk": {
+              "minSdkVersion": 23,
+              "targetSdkVersion": 33
+            },
+            "signer": {
+              "sha256": [
+                "a454b87a1847a89ed7f5e70fba6bba96f3ef29c26e0981204fe347bf231dfd5b"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.ACCESS_WIFI_STATE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 18
+              },
+              {
+                "name": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 18
+              }
+            ]
+          }
+        },
         "10a4ad0fe599ed6b5c7fa450a0678b4e4606252be3906f9c27dd2484ea086682": {
           "added": 1684963270000,
           "file": {
@@ -25611,7 +25673,7 @@
           "Guardian Project"
         ],
         "issueTracker": "https://github.com/guardianproject/proofmode-android/issues",
-        "lastUpdated": 1750320726000,
+        "lastUpdated": 1796648372055,
         "license": "GPL-3.0-or-later",
         "sourceCode": "https://github.com/guardianproject/proofmode-android",
         "authorEmail": "support@guardianproject.info",
@@ -25624,6 +25686,102 @@
         "preferredSigner": "f006a20481c71a690de02e385ab0c9fa4ac1245240f68102682703ba0656867a"
       },
       "versions": {
+        "b08711cd3a1a05a29e0b487e9518d2c107f2594d2707fa4c645bae9a87dbbcbf": {
+          "added": 1707858985000,
+          "file": {
+            "name": "/ProofMode-2.2.0-RC-2-artwork-universal-release.apk",
+            "sha256": "b08711cd3a1a05a29e0b487e9518d2c107f2594d2707fa4c645bae9a87dbbcbf",
+            "size": 49883162,
+            "ipfsCIDv1": "bafybeicjlskanerc34idviunmyiuuilxsd7nrb3q3ssgdlutlqcvyyd2va"
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi",
+              "armeabi-v7a",
+              "mips",
+              "mips64",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "2.2.0-RC-2",
+            "versionCode": 220302,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 34
+            },
+            "signer": {
+              "sha256": [
+                "f006a20481c71a690de02e385ab0c9fa4ac1245240f68102682703ba0656867a"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.READ_MEDIA_IMAGES"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_VIDEO"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_AUDIO"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.ACCESS_MEDIA_LOCATION"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.READ_PHONE_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.GET_ACCOUNTS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "org.witness.proofmode.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeComp": {
+              "en-US": "ProofMode uses a number of proprietary Google Play Services libraries, such as Play Integrity (SafetyNet), FusionLocationProvider and others, to provide extra assurances about the provenance of media files generated on an Android device.\n"
+            }
+          }
+        },
         "807eba786ba8578b8252a7adf47f3ea19cc2959b805086f25b942052ab29fd1c": {
           "added": 1684963277000,
           "file": {

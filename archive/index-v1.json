@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796625989092,
+    "timestamp": 1796648390376,
     "version": 30000,
     "maxage": 14,
     "name": "Guardian Project Archive",
@@ -386,7 +386,7 @@
         "Internet"
       ],
       "changelog": "https://github.com/guardianproject/orbot/releases",
-      "suggestedVersionCode": "1700300100",
+      "suggestedVersionCode": "1721300100",
       "donate": "https://www.torproject.org/donate/donate.html.en",
       "issueTracker": "https://github.com/guardianproject/orbot/issues",
       "liberapay": "GuardianProject",
@@ -398,7 +398,7 @@
       "webSite": "https://guardianproject.info/apps/org.torproject.android",
       "added": 1374451200000,
       "packageName": "org.torproject.android",
-      "lastUpdated": 1769496570000
+      "lastUpdated": 1796648372055
     },
     {
       "allowedAPKSigningKeys": [
@@ -501,7 +501,7 @@
         "Multimedia",
         "Guardian Project"
       ],
-      "suggestedVersionCode": "190302",
+      "suggestedVersionCode": "220302",
       "issueTracker": "https://github.com/guardianproject/proofmode-android/issues",
       "liberapay": "GuardianProject",
       "license": "GPL-3.0-or-later",
@@ -509,7 +509,7 @@
       "sourceCode": "https://github.com/guardianproject/proofmode-android",
       "added": 1596672000000,
       "packageName": "org.witness.proofmode",
-      "lastUpdated": 1750320726000
+      "lastUpdated": 1796648372055
     },
     {
       "allowedAPKSigningKeys": [
@@ -19710,6 +19710,68 @@
     ],
     "org.torproject.android": [
       {
+        "added": 1707858981000,
+        "apkName": "Orbot-17.2.1-RC-1-tor-0.4.8.7-fullperm-universal-release.apk",
+        "hash": "41e742c77c7c374245ee44f1ef58a250840db876576ac9780690aaa358e7ece1",
+        "hashType": "sha256",
+        "minSdkVersion": 23,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.torproject.android",
+        "sig": "8bd7e51b479aeba908ff46ada3305a29",
+        "signer": "a454b87a1847a89ed7f5e70fba6bba96f3ef29c26e0981204fe347bf231dfd5b",
+        "size": 112309130,
+        "targetSdkVersion": 33,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.ACCESS_WIFI_STATE",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            18
+          ],
+          [
+            "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            18
+          ]
+        ],
+        "versionCode": 1721300100,
+        "versionName": "17.2.1-RC-1-tor-0.4.8.7"
+      },
+      {
         "added": 1684963270000,
         "apkName": "Orbot-17.0.0-RC-1-tor.0.4.7.11-fullperm-universal-release.apk",
         "hash": "10a4ad0fe599ed6b5c7fa450a0678b4e4606252be3906f9c27dd2484ea086682",
@@ -27600,6 +27662,107 @@
       }
     ],
     "org.witness.proofmode": [
+      {
+        "added": 1707858985000,
+        "apkName": "ProofMode-2.2.0-RC-2-artwork-universal-release.apk",
+        "hash": "b08711cd3a1a05a29e0b487e9518d2c107f2594d2707fa4c645bae9a87dbbcbf",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi",
+          "armeabi-v7a",
+          "mips",
+          "mips64",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "org.witness.proofmode",
+        "sig": "d70ac6a02b53ebdd1354ea7af7b9ceee",
+        "signer": "f006a20481c71a690de02e385ab0c9fa4ac1245240f68102682703ba0656867a",
+        "size": 49883162,
+        "targetSdkVersion": 34,
+        "uses-permission": [
+          [
+            "android.permission.READ_MEDIA_IMAGES",
+            null
+          ],
+          [
+            "android.permission.READ_MEDIA_VIDEO",
+            null
+          ],
+          [
+            "android.permission.READ_MEDIA_AUDIO",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_MEDIA_LOCATION",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.CAMERA",
+            null
+          ],
+          [
+            "android.permission.RECORD_AUDIO",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.READ_PHONE_STATE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.GET_ACCOUNTS",
+            null
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "org.witness.proofmode.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 220302,
+        "versionName": "2.2.0-RC-2"
+      },
       {
         "added": 1684963277000,
         "apkName": "ProofMode-0.0.19-RC-2-artwork-release.apk",
