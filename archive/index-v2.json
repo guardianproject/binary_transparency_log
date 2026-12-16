@@ -27,37 +27,38 @@
         "url": "https://s3.amazonaws.com/guardianproject/fdroid/archive",
         "countryCode": "US",
         "dnsA": [
-          "16.15.199.58",
-          "16.15.207.111",
-          "16.15.213.168",
-          "16.15.230.118",
-          "16.15.237.134",
-          "16.15.255.219",
-          "52.217.132.0",
-          "52.217.230.80"
+          "16.15.199.90",
+          "16.15.207.21",
+          "16.15.213.162",
+          "16.15.245.210",
+          "16.15.254.206",
+          "52.217.160.240",
+          "52.217.72.198",
+          "54.231.227.144"
         ]
       },
       {
         "url": "https://s3.dualstack.us-east-1.amazonaws.com/guardianproject/fdroid/archive",
         "countryCode": "US",
         "dnsA": [
-          "16.15.229.40",
-          "16.15.236.8",
-          "16.15.237.56",
-          "16.15.252.186",
-          "16.15.252.21",
-          "52.216.49.176",
-          "52.217.141.216",
-          "54.231.165.136"
+          "16.15.161.102",
+          "16.15.207.186",
+          "16.15.228.129",
+          "16.15.245.221",
+          "16.15.246.193",
+          "16.15.252.71",
+          "16.182.64.248",
+          "52.216.51.200"
         ],
         "dnsAAAA": [
-          "2600:1f60:8060:1::100f:fc32",
-          "2600:1f60:8060:1::100f:ff16",
-          "2600:1f60:8080:1::100f:edfb",
-          "2600:1f60:80c0:1::100f:d45e",
-          "2600:1f60:80c0:1::100f:d6dc",
-          "2600:1f61:8022::100f:aef9",
-          "2600:1f61:80a2::100f:a245"
+          "2600:1f60:8060:1::100f:fd21",
+          "2600:1f60:8060:1::100f:fe7d",
+          "2600:1f60:8060:1::100f:fff4",
+          "2600:1f60:8080:1::100f:ee20",
+          "2600:1f60:8080:1::100f:ee99",
+          "2600:1f60:80a0:1::100f:f436",
+          "2600:1f61:80a2::100f:a288",
+          "2600:1f61:80c1::100f:a5dc"
         ]
       },
       {
@@ -112,7 +113,7 @@
         ]
       }
     ],
-    "timestamp": 1797317266143,
+    "timestamp": 1797407067324,
     "antiFeatures": {
       "NonFreeComp": {
         "description": {
@@ -7249,7 +7250,7 @@
           "Internet"
         ],
         "issueTracker": "https://bugzilla.mozilla.org/",
-        "lastUpdated": 1796798861199,
+        "lastUpdated": 1797407054457,
         "license": "MPL-2.0",
         "sourceCode": "https://hg.mozilla.org/mozilla-central/",
         "webSite": "https://www.mozilla.org/en-US/firefox/browsers/mobile/focus/",
@@ -7261,6 +7262,135 @@
         "preferredSigner": "6203a473be36d64ee37f87fa500edbc79eab930610ab9b9fa4ca7d5c1f1b4ffc"
       },
       "versions": {
+        "4dbabd8973afea273e7f976fb5621373a8f56a8b9d6807a05951425b402969f4": {
+          "added": 1795590193297,
+          "file": {
+            "name": "/org.mozilla.klar_403222206.apk",
+            "sha256": "4dbabd8973afea273e7f976fb5621373a8f56a8b9d6807a05951425b402969f4",
+            "size": 115764001,
+            "ipfsCIDv1": "bafybeie5z2n26m3xu7zom6nfuaee3kt65afqta2sckoxb2r3cwczipmjxq"
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "161.0",
+            "versionCode": 403222206,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "6203a473be36d64ee37f87fa500edbc79eab930610ab9b9fa4ca7d5c1f1b4ffc"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "com.android.launcher.permission.INSTALL_SHORTCUT"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.CAMERA"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "com.samsung.android.providers.context.permission.WRITE_USE_APP_FEATURE_SURVEY"
+              },
+              {
+                "name": "android.permission.QUERY_ALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_LOCAL_NETWORK"
+              },
+              {
+                "name": "android.permission.RECORD_AUDIO"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_AUDIO"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.CREDENTIAL_MANAGER_SET_ORIGIN"
+              },
+              {
+                "name": "android.permission.CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS"
+              },
+              {
+                "name": "android.permission.DOWNLOAD_WITHOUT_NOTIFICATION"
+              },
+              {
+                "name": "org.mozilla.klar.permission.RECEIVE_DOWNLOAD_BROADCAST"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_VISUAL_USER_SELECTED"
+              },
+              {
+                "name": "android.permission.USE_BIOMETRIC"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.MODIFY_AUDIO_SETTINGS"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "org.mozilla.klar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ],
+            "usesPermissionSdk23": [
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.USE_FINGERPRINT"
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeComp": {
+              "en-US": "Firefox Klar uses a number of proprietary Google Play Services libraries, such as Google In-App Payments, Firebase Cloud Messaging and others.\n"
+            }
+          }
+        },
         "cdd3abb11e1fb86577c26ae7589ea1f525212a1ff52c30cc88da2d7b4e1a5df2": {
           "added": 1794984501622,
           "file": {
